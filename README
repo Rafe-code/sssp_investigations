@@ -1,0 +1,8 @@
+Project to investigate single source shortest path (SSSP) algorithms. Will vary the algorithm and the implementation method.
+
+Rough plan:
+1. Generate problem instances using python's networkx library
+2. Solve using Dijkstra's on python
+3. Solve using Bellman-Ford on python
+4. Repeat for Dijkstra and Bellman-Ford using Rust
+5. Put into QUBO format for QAOA on quantum hardware (IBM?)
