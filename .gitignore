@@ -4,3 +4,5 @@
 data/0_raw/*
 # virtual environment
 .venv/
+
+sandbox.ipynb
